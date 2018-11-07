@@ -6,7 +6,7 @@ Welcome to the µTube wiki!
 * [Front-end routes and components][front]
 * [Back-end routes][back]
 
-[mvp]: ./mvp-list.md
+[mvp]: ./MVP-list.md
 [schema]: ./mvp-list.md
 [samplestate]: ./mvp-list.md
 [front]: ./mvp-list.md
