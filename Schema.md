@@ -2,7 +2,7 @@
 ## Tables
 * users
 * sessions
-* videos
+* videos (this will be the hard part)
 * views
 * comments
 * likes
