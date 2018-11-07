@@ -7,6 +7,7 @@
 * comments
 * likes
 * subscribers (bonus)
+* likes polymorphic (bonus)
 
 ## `users`
 
@@ -78,5 +79,16 @@
 | id     | integer   | not null, primary key |
 | user_id | integer | not null, foreign key: users.id, indexed |
 | subscriber_id | integer | not null, foreign key: users.id, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+## `likes` polymorphic (bonus)
+
+| column | data type | details |
+| ---    | ---       | ---     |
+| id     | integer   | not null, primary key |
+| liekable_id | integer | not null, foreign key: videos.id / comments.id / users.id, indexed |
+| liekable_type | string | not null|
+| user_id | integer | not null, foreign key: users.id, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
