@@ -89,8 +89,8 @@
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
 | dislike | boolean | not null, default: false |
-| likeable_id | integer | not null, foreign key: videos.id / comments.id / users.id, indexed |
-| likeable_type | string | not null|
+| likeable_id | integer | not null, foreign key, indexed |
+| likeable_type | string | not null, [video, user, comment] |
 | user_id | integer | not null, foreign key: users.id, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
