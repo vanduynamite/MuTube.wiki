@@ -2,10 +2,10 @@
 ## Tables
 * users
 * sessions
-* videos (this will be the hard part)
-* views
+* videos
 * comments
 * likes
+* views (bonus)
 * subscribers (bonus)
 * likes polymorphic (bonus)
 
@@ -25,7 +25,7 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
-| user_id | integer | not null, foreign key: users.id |
+| user_id | integer | not null, foreign key |
 | session_token | string | not null, unique, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -35,18 +35,8 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
-| user_id | integer | not null, foreign key: users.id, indexed |
-| url | string | not null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-## `views`
-
-| column | data type | details |
-| ---    | ---       | ---     |
-| id     | integer   | not null, primary key |
-| video_id | integer | not null, foreign key: videos.id, indexed |
-| user_id | integer | foreign key: users.id, indexed |
+| user_id | integer | not null, foreign key, indexed |
+| url | string | not null, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -55,9 +45,9 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
-| video_id | integer | not null, foreign key: videos.id, indexed |
-| user_id | integer | not null, foreign key: users.id, indexed |
-| parent_comment_id | integer | foreign key: comments.id, indexed |
+| video_id | integer | not null, foreign key, indexed |
+| user_id | integer | not null, foreign key, indexed |
+| parent_comment_id | integer | foreign key, indexed |
 | body | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -67,8 +57,19 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
-| video_id | integer | not null, foreign key: videos.id, indexed |
-| user_id | integer | not null, foreign key: users.id, indexed |
+| dislike | boolean | not null, default: false |
+| video_id | integer | not null, foreign key, indexed, unique with user_id |
+| user_id | integer | not null, foreign key, indexed, unique with video_id |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
+## `views` (bonus)
+
+| column | data type | details |
+| ---    | ---       | ---     |
+| id     | integer   | not null, primary key |
+| video_id | integer | not null, foreign key, indexed |
+| user_id | integer | foreign key: users.id, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -77,8 +78,8 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
-| user_id | integer | not null, foreign key: users.id, indexed |
-| subscriber_id | integer | not null, foreign key: users.id, indexed |
+| user_id | integer | not null, foreign key, indexed, unique with subscriber_id |
+| subscriber_id | integer | not null, foreign key, indexed, unique with user_id |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -87,6 +88,7 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
+| dislike | boolean | not null, default: false |
 | likeable_id | integer | not null, foreign key: videos.id / comments.id / users.id, indexed |
 | likeable_type | string | not null|
 | user_id | integer | not null, foreign key: users.id, indexed |
