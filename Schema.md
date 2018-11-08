@@ -16,6 +16,7 @@
 | id     | integer   | not null, primary key |
 | username | string | not null, indexed, unique |
 | name | string | not null, indexed |
+| user_image_url | string | |
 | email | string | not null, indexed, unique |
 | password_digest | string | not null |
 | created_at | datetime | not null |
