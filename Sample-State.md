@@ -5,6 +5,14 @@
       1: {
         id: 1,
         username: "vanduynamite",
+        name: "Paul And Cats",
+        uploadedVideos: [12, 69, 753],
+        thisVideoLike: -1,
+      },
+      93: {
+        id: 93,
+        username: "cowman32",
+        name: "Smart Cow Channel",
         uploadedVideos: [12, 69, 753],
         thisVideoLike: -1,
       },
@@ -12,11 +20,23 @@
     videos: {
       12: {
         id: 12,
+        user_id: 93,
         title: "This meowing cat is crazy!",
         description: "I caught my cat meowing like a dolphin!",
         views: 145364,
         likes: 3771851,
         dislikes: 4773,
+        createdTimeAgo: "2 Months",
+      },
+      14: {
+        id: 14,
+        user_id: 102,
+        title: "Cows moo Beethoven's ninth",
+        description: "A farmer trained his herd to moo to this great classic",
+        views: 54,
+        likes: 21342,
+        dislikes: 56332,
+        createdTimeAgo: "3 days",
       },
     },
     comments: {
@@ -38,6 +58,10 @@
   },
   ui: {
     loading: true/false,
+    paused: false,
+    timeElapsed: 0:12,
+    fullScreen: false,
+    volume: 0.72,
   },
   errors: {
     login: ["Incorrect username or password"],
@@ -46,6 +70,7 @@
   },
   session: {
     currentUserId: 1
+    currentVideoId: 12
   }
 }
 ```
