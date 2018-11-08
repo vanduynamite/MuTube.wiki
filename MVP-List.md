@@ -16,13 +16,10 @@
 * Anyone can see the current like and dislike count on each video
 ### 7. Production README
 
-
-## Bonus MVPs
-
-### Views of a video
+### (Bonus) Views of a video
 * Video shows how many views it has gotten
-### User page
+### (Bonus) User page
 * Show a user's channel with a list of videos they have uploaded
-### Subscribe to a channel
+### (Bonus) Subscribe to a channel
 * Allow other users to subscribe to another user's channel
 * Subscribed content shows up in a specific section
