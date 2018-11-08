@@ -38,7 +38,7 @@
 | id     | integer   | not null, primary key |
 | title | string | not null, indexed |
 | description | text | |
-| user_id | integer | not null, foreign key, indexed |
+| uploader_id | integer | not null, foreign key, indexed |
 | url | string | not null, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
@@ -81,7 +81,7 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
-| user_id | integer | not null, foreign key, indexed, unique with subscriber_id |
+| channel_id | integer | not null, foreign key, indexed, unique with subscriber_id |
 | subscriber_id | integer | not null, foreign key, indexed, unique with user_id |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
