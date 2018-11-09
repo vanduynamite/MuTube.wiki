@@ -61,7 +61,7 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
-| dislike | boolean | not null, default: false |
+| is_dislike | boolean | not null, default: false |
 | video_id | integer | not null, foreign key, indexed, unique with user_id |
 | user_id | integer | not null, foreign key, indexed, unique with video_id |
 | created_at | datetime | not null |
