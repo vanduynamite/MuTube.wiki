@@ -92,7 +92,7 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
-| dislike | boolean | not null, default: false |
+| is_dislike | boolean | not null, default: false |
 | likeable_id | integer | not null, foreign key, indexed |
 | likeable_type | string | not null, [video, user, comment] |
 | user_id | integer | not null, foreign key: users.id, indexed |
