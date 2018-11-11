@@ -69,7 +69,7 @@
     },
   },
   ui: {
-    loading: true/false,
+    loading: false,
     paused: false,
     fullScreen: false,
     volume: 0.72,
