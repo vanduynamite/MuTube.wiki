@@ -5,7 +5,7 @@ Welcome to the µTube wiki!
 * [MVP List][mvp]
 * [Schema][schema]
 * [Sample State][samplestate]
-* [Front-end routes and components][front]
+* [Front-end routes][front]
 * [Back-end routes][back]
 
 [mvp]: https://github.com/vanduynamite/MuTube/wiki/MVP-List
