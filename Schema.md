@@ -62,10 +62,12 @@
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
 | is_dislike | boolean | not null, default: false |
-| video_id | integer | not null, foreign key, indexed, unique with user_id |
-| user_id | integer | not null, foreign key, indexed, unique with video_id |
+| video_id | integer | not null, foreign key, indexed |
+| user_id | integer | not null, foreign key, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+`likes` will have scoped uniqueness on video_id and user_id.
 
 ## `views` (bonus)
 
@@ -82,10 +84,12 @@
 | column | data type | details |
 | ---    | ---       | ---     |
 | id     | integer   | not null, primary key |
-| channel_id | integer | not null, foreign key, indexed, unique with subscriber_id |
-| subscriber_id | integer | not null, foreign key, indexed, unique with user_id |
+| channel_id | integer | not null, foreign key, indexed |
+| subscriber_id | integer | not null, foreign key, indexed |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+`subscribers` will have scoped uniqueness on subscriber_id and user_id.
 
 ## `likes` polymorphic (bonus)
 
