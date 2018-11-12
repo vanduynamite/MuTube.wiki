@@ -80,7 +80,7 @@
     commentBody: ["Please enter text"],
   },
   session: {
-    currentUserId: 1
+    id: 1
   }
 }
 ```
