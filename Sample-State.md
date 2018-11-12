@@ -81,7 +81,6 @@
   },
   session: {
     currentUserId: 1
-    currentVideoId: 12
   }
 }
 ```
