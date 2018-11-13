@@ -5,7 +5,8 @@
       1: {
         id: 1,
         username: "vanduynamite",
-        name: "Paul And Cats",
+        firstName: "Paul",
+        lastName: "van Duyn",
         userImageUrl: "http://someotherplacewhereimagesarehosted",
         uploadedVideos: [12, 69, 753],
         likedVideos: [12, 41],
@@ -13,7 +14,8 @@
       93: {
         id: 93,
         username: "cowman32",
-        name: "Smart Cow Channel",
+        firstName: "Smart",
+        lastName: "Cows",
         userImageUrl: "http://someotherotherplacewhereimagesarehosted",
         uploadedVideos: [14, 222, 831],
         likedVideos: [],
@@ -82,7 +84,8 @@
     commentBody: ["Please enter text"],
   },
   session: {
-    id: 1
+    id: 1,
+    potentialUserId: 1,
   }
 }
 ```
