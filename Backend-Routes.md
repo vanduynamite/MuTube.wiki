@@ -9,10 +9,6 @@
   * Create a new user
 * **(bonus)** `/api/users/:id` GET
   * Get info on a user when viewing their page
-* **(bonus)** `/api/users/:id/subscribe` POST
-  * Subscribe current user to user_id
-* **(bonus)** `/api/users/:id/subscribe` DELETE
-  * Unsubscribe current user from user_id
 
 ## `videos`
 * `/api/videos` POST
@@ -23,8 +19,6 @@
   * Get info on all videos when showing the index
 * `/api/videos/:id` GET
   * Get info on a specific video when viewing its page
-* **(bonus)** `/api/videos/:id/views` POST
-  * Adds a view for the video by the current user
 
 ## `comments`
 * `/api/videos/:id/comments` POST
@@ -34,14 +28,22 @@
 * `/api/comments/:id` DELETE
   * Delete a comment
 
-## `video likes`
+## `likes`
 * `/api/videos/:id/like` POST
   * Add a like or dislike to the video with the current user
 * `/api/videos/:id/like` DELETE
   * Deletes the current like or dislike on the video with the current user
 
-## `comment likes` (bonus)
+## `views` (bonus)
+* `/api/videos/:id/views` POST
+  * Adds a view for the video by the current user
+
+## `likes` polymorphic (bonus)
 * `/api/comments/:id/like` POST
   * Add a like or dislike to the comment with the current user
 * `/api/comments/:id/like` DELETE
   * Deletes the current like or dislike on the comment with the current user
+
+## `subscription` (bonus)
+* `/api/users/:id/subscribe` DELETE
+  * Unsubscribe current user from user_id
