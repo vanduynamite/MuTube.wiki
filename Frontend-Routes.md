@@ -9,16 +9,14 @@
   * Local state which renders it is toggled by the user
 * Main-index component
   * Only rendered on exact /
-  * Basically a flexed list
+  * Basically a flexed list of videos
 ## /login (exact)
 * Login-form component
-  * Always rendered
-  * Partial with /signup, pass a parameter or two that will render specifics
+  * Always rendered at /login
 * This must appear in a switch before / route
 ## /signup (exact)
 * Login-form component
-  * Always rendered
-  * Partial with /login, pass a parameter or two that will render specifics
+  * Always rendered at /signup
 * This must appear in a switch before / route
 ## /upload
 * Main-upload component 
@@ -30,7 +28,7 @@
   * Streams the video! 
 * Right-sidebar component 
   * Always rendered 
-  * Shows up next
+  * Shows up next (randomly determined for now)
 * Video-details component 
   * Always rendered 
   * Has a bunch of subcomponents for various purposes
@@ -53,7 +51,7 @@
 * Left-sidebar
   * Sections of the website
 * Main-index
-  * List of videos with details
+  * List of videos with details (randomly determined for now)
   * Links to each video
 * Login-form
 * Main-user **(bonus)**
