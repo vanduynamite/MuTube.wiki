@@ -1,14 +1,16 @@
 ### 1. Hosting on Heroku
 _Estimated Completion: Tuesday 13NOV18_
+_Actual Completion: Tuesday 13NOV18_
 
 ### 2. New account creation, login, and demo login
-_Estimated Completion: Tuesday 13NOV18_
+_Estimated Completion: Wednesday 14NOV18_
+_Actual Completion: Wednesday 14NOV18_
 * Users can sign up, sign in, and log out
 * Users can use the demo login to try the site
 * Users can't use some features when not logged in (uploading, commenting, liking, subscribing)
 
 ### 3. Upload and watch videos
-_Estimated Completion: Thursday 18NOV18_
+_Estimated Completion: Friday 19NOV18_
 * Users can upload videos to their user account
 * Anyone (logged in or not) can stream videos, with pause, play, and scrub features
 
