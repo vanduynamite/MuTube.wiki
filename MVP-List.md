@@ -1,9 +1,11 @@
 ### 1. Hosting on Heroku
 _Estimated Completion: Tuesday 13NOV18_
+
 _Actual Completion: Tuesday 13NOV18_
 
 ### 2. New account creation, login, and demo login
 _Estimated Completion: Wednesday 14NOV18_
+
 _Actual Completion: Wednesday 14NOV18_
 * Users can sign up, sign in, and log out
 * Users can use the demo login to try the site
