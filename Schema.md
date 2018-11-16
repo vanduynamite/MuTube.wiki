@@ -40,7 +40,7 @@
 | title | string | not null, indexed |
 | description | text | |
 | uploader_id | integer | not null, foreign key, indexed |
-| url | string | not null, unique |
+| video_url | string | not null, unique |
 | thumb_url | string | not null, unique |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
