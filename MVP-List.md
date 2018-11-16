@@ -1,12 +1,12 @@
 ### 1. Hosting on Heroku
 _Estimated Completion: Tuesday 13NOV18_
 
-_Actual Completion: Tuesday 13NOV18_
+_Actual Completion: **Tuesday 13NOV18**_
 
 ### 2. New account creation, login, and demo login
 _Estimated Completion: Wednesday 14NOV18_
 
-_Actual Completion: Wednesday 14NOV18_
+_Actual Completion: **Wednesday 14NOV18**_
 * Users can sign up, sign in, and log out
 * Users can use the demo login to try the site
 * Users can't use some features when not logged in (uploading, commenting, liking, subscribing)
@@ -18,6 +18,8 @@ _Estimated Completion: Friday 19NOV18_
 
 ### 4. Search videos
 _Estimated Completion: Monday 20NOV18_
+
+_Actual Completion: **Friday 19NOV18**_
 * Anyone can search the database of videos for regex matched videos
 
 ### 5. Comment on videos
@@ -34,6 +36,7 @@ _Estimated Completion: Wednesday 22NOV18_
 _Estimated Completion: Friday 23NOV18_
 
 ### (Bonus) Views of a video
+_Actual Completion: **Friday 19NOV18**_
 * Video shows how many views it has gotten
 ### (Bonus) User page
 * Show a user's channel with a list of videos they have uploaded
