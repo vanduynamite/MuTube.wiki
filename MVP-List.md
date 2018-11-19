@@ -33,12 +33,12 @@ _Estimated: Friday 23NOV18_
 ### (Bonus) Views of a video
 _Completed: **Friday 19NOV18**_
 * Video shows how many views it has gotten
+### (Bonus) Likes on a comment
+* Logged in users can like/dislike comments
 ### (Bonus) User page
 * Show a user's channel with a list of videos they have uploaded
 ### (Bonus) Subscribe to a channel
 * Allow other users to subscribe to another user's channel
 * Subscribed content shows up in a specific section
-### (Bonus) Likes on a comment
-* Logged in users can like/dislike comments
 ### (Bonus) Comment on a comment
 * Logged in users can comment on comments (one layer deep)
