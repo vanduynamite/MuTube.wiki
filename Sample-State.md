@@ -77,6 +77,10 @@
     paused: false,
     fullScreen: false,
     volume: 0.72,
+    spaceToPlay: true,
+    recentUploadUI: false,
+    updateSearchField: false,
+    showCommentButtons: true,
   },
   errors: {
     session: ["Incorrect username or password"],
