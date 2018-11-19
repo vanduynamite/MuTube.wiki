@@ -21,7 +21,6 @@ _Estimated: Monday 19NOV18, **Actual: Friday 16NOV18**_
 ### 5. Comment on videos
 _Estimated: Tuesday 21NOV18_
 * Logged in users can comment on videos
-* Logged in users can comment on comments (one layer deep)
 
 ### 6. Likes/dislikes on videos
 _Estimated: Wednesday 22NOV18, **Actual: Monday 19NOV18**_
@@ -40,4 +39,6 @@ _Completed: **Friday 19NOV18**_
 * Allow other users to subscribe to another user's channel
 * Subscribed content shows up in a specific section
 ### (Bonus) Likes on a comment
-* Allow user to like/dislike comments
+* Logged in users can like/dislike comments
+### (Bonus) Comment on a comment
+* Logged in users can comment on comments (one layer deep)
