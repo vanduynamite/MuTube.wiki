@@ -9,12 +9,12 @@ _Estimated: Wednesday 14NOV18, **Actual: Wednesday 14NOV18**_
 * Users can't use some features when not logged in (uploading, commenting, liking, subscribing)
 
 ### 3. Upload and watch videos
-_Estimated: Friday 19NOV18, **Actual: Monday 19NOV18**_
+_Estimated: Friday 16NOV18, **Actual: Monday 19NOV18**_
 * Users can upload videos to their user account
 * Anyone (logged in or not) can stream videos, with pause, play, and scrub features
 
 ### 4. Search videos
-_Estimated: Monday 20NOV18, **Actual: Friday 19NOV18**_
+_Estimated: Monday 19NOV18, **Actual: Friday 16NOV18**_
 
 * Anyone can search the database of videos for regex matched videos
 
@@ -24,7 +24,7 @@ _Estimated: Tuesday 21NOV18_
 * Logged in users can comment on comments (one layer deep)
 
 ### 6. Likes/dislikes on videos
-_Estimated: Wednesday 22NOV18_
+_Estimated: Wednesday 22NOV18, **Actual: Monday 19NOV18**_
 * Logged in users can like or dislike videos
 * Anyone can see the current like and dislike count on each video
 
@@ -39,3 +39,5 @@ _Completed: **Friday 19NOV18**_
 ### (Bonus) Subscribe to a channel
 * Allow other users to subscribe to another user's channel
 * Subscribed content shows up in a specific section
+### (Bonus) Likes on a comment
+* Allow user to like/dislike comments
