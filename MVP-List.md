@@ -16,7 +16,7 @@ _Estimated: Friday 16NOV18, **Actual: Monday 19NOV18**_
 ### 4. Search videos
 _Estimated: Monday 19NOV18, **Actual: Friday 16NOV18**_
 
-* Anyone can search the database of videos for regex matched videos
+* Anyone can search the database of videos for word matched videos
 
 ### 5. Comment on videos
 _Estimated: Tuesday 21NOV18_
