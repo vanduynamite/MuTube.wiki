@@ -52,7 +52,7 @@
 | id     | integer   | not null, primary key |
 | video_id | integer | not null, foreign key, indexed |
 | user_id | integer | not null, foreign key, indexed |
-| parent_comment_id | integer | foreign key, indexed |
+| parent_comment_id | integer | foreign key, indexed **(bonus)** |
 | body | string | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
