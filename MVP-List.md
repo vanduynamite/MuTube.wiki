@@ -19,7 +19,7 @@ _Estimated: Monday 19NOV18, **Actual: Friday 16NOV18**_
 * Anyone can search the database of videos for word matched videos
 
 ### 5. Comment on videos
-_Estimated: Tuesday 21NOV18_
+_Estimated: Tuesday 21NOV18, **Actual: Wednesday 21NOV18**_
 * Logged in users can comment on videos
 
 ### 6. Likes/dislikes on videos
@@ -31,9 +31,10 @@ _Estimated: Wednesday 22NOV18, **Actual: Monday 19NOV18**_
 _Estimated: Friday 23NOV18_
 
 ### (Bonus) Views of a video
-_Completed: **Friday 19NOV18**_
+_Completed: **Friday 16NOV18**_
 * Video shows how many views it has gotten
 ### (Bonus) Likes on a comment
+_Completed: **Tuesday 20NOV18**_
 * Logged in users can like/dislike comments
 ### (Bonus) User page
 * Show a user's channel with a list of videos they have uploaded
