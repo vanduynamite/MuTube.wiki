@@ -39,6 +39,7 @@ _Completed: **Tuesday 20NOV18**_
 ### (Bonus) User page
 * Show a user's channel with a list of videos they have uploaded
 ### (Bonus) Subscribe to a channel
+_Completed: **Wednesday 21NOV18**_
 * Allow other users to subscribe to another user's channel
 * Subscribed content shows up in a specific section
 ### (Bonus) Comment on a comment
