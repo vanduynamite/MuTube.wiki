@@ -80,7 +80,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## `subscribers` (bonus)
+## `subscriptions` (bonus)
 
 | column | data type | details |
 | ---    | ---       | ---     |
@@ -90,7 +90,7 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-`subscribers` will have scoped uniqueness on subscriber_id and user_id.
+`subscriptions` will have scoped uniqueness on subscriber_id and user_id.
 
 ## `likes` polymorphic (bonus)
 
