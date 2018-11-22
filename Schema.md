@@ -6,7 +6,7 @@
 * comments
 * likes
 * views (bonus)
-* subscribers (bonus)
+* subscriptions (bonus)
 * likes polymorphic (bonus)
 
 ## `users`
