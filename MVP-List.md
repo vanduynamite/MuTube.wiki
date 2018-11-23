@@ -36,11 +36,12 @@ _Completed: **Friday 16NOV18**_
 ### (Bonus) Likes on a comment
 _Completed: **Tuesday 20NOV18**_
 * Logged in users can like/dislike comments
-### (Bonus) User page
-* Show a user's channel with a list of videos they have uploaded
 ### (Bonus) Subscribe to a channel
 _Completed: **Wednesday 21NOV18**_
 * Allow other users to subscribe to another user's channel
 * Subscribed content shows up in a specific section
+### (Bonus) User page
+_Completed: **Friday 23NOV18**_
+* Show a user's channel with a list of videos they have uploaded
 ### (Bonus) Comment on a comment
 * Logged in users can comment on comments (one layer deep)
